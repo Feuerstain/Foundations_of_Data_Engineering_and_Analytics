@@ -38,6 +38,14 @@ Foundations_of_Data_Engineering_and_Analytics/
 │   ├── sheet05_abgabe.html   # Export für OLAT
 │   ├── sheet05.pdf           # Angabe
 │   └── data/20news-bydate_py3.pkz   # 20 Newsgroups (Cache von scikit-learn, läuft offline)
+├── 06/                       # Sheet 6 – Feature Engineering, Dimensionality Reduction, Clustering
+│   ├── sheet06.ipynb         # Übungsversion: Aufgabe/Tipp, Lösung auskommentiert
+│   ├── sheet06_abgabe.ipynb  # fertige Lösung (Abgabe)
+│   ├── sheet06_abgabe.html   # Export für OLAT
+│   ├── sheet06_simpel.ipynb  # einfache Fassung: gleiche Ergebnisse, so wenig Code und Text wie möglich
+│   ├── sheet06_simpel.html   # Export der einfachen Fassung
+│   ├── sheet06.pdf           # Angabe
+│   └── data/                 # spotify_tracks.csv (Hugging Face) + Fashion-MNIST (OpenML-Cache), läuft offline
 ├── VO-Folien/                # Vorlesungsfolien (DEA-NN-<Thema>.pdf)
 ├── pyproject.toml            # Abhängigkeiten
 ├── uv.lock                   # exakte, gepinnte Paketversionen
