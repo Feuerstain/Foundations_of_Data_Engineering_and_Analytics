@@ -46,6 +46,11 @@ Foundations_of_Data_Engineering_and_Analytics/
 │   ├── sheet06_simpel.html   # Export der einfachen Fassung
 │   ├── sheet06.pdf           # Angabe
 │   └── data/                 # spotify_tracks.csv (Hugging Face) + Fashion-MNIST (OpenML-Cache), läuft offline
+├── 07/                       # Sheet 7 – Regression (lineare/polynomiale Regression, Huber)
+│   ├── sheet07.ipynb         # Lösung (Abgabe)
+│   ├── sheet07.html          # Export für OLAT
+│   ├── sheet07.pdf           # Angabe
+│   └── data/                 # ccpp.csv (UCI, Datensatz 294) + robust_regression.csv (OLAT)
 ├── VO-Folien/                # Vorlesungsfolien (DEA-NN-<Thema>.pdf)
 ├── pyproject.toml            # Abhängigkeiten
 ├── uv.lock                   # exakte, gepinnte Paketversionen
@@ -97,6 +102,7 @@ uv run jupyter nbconvert --to pdf  01/sheet01.ipynb   # statische PDF-Variante
 | playwright | 1.64.1  |
 | scikit-learn | 1.9.1 |
 | nltk       | 3.10.4  |
+| statsmodels | 0.15.0 |
 
 Für den Crawler aus Sheet 3 braucht Playwright zusätzlich einen Browser:
 `uv run playwright install chromium`. Das Notebook selbst läuft auch ohne,
