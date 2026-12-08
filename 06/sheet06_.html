@@ -12046,6 +12046,23 @@ and in the standardized audio feature space, and explain the difference.</p>
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da934951">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p><strong>Roh und standardisiert.</strong> Roh sind die Features in ihren ursprünglichen Einheiten.
+Standardisiert heißt: von jedem Feature den Mittelwert abziehen und durch die Standardabweichung
+teilen. Danach hat jedes Feature Mittelwert 0 und Standardabweichung 1. Der Wert sagt dann, wie
+viele Standardabweichungen ein Track über oder unter dem Durchschnitt liegt.</p>
+<p>Beispiel Bohemian Rhapsody und Tiny Dancer: Roh unterscheiden sie sich bei der Dauer um 22.146 ms
+und bei der Energie um 0,031. In der Distanz zählt roh praktisch nur die Dauer. Standardisiert sind
+beide Unterschiede vergleichbar groß.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fbf06c48">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -12437,6 +12454,21 @@ verschiedene weit auseinander.</li>
 <p>Show a scree plot and the cumulative explained variance, and compare them with PCA on the raw audio
 features.</p>
 </blockquote>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=11b80b40">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p><strong>Einzeln und kumuliert.</strong> Einzeln ist der Anteil der Varianz, den eine Komponente allein
+erklärt (Scree Plot). Kumuliert ist die laufende Summe (<code>np.cumsum</code>): wie viel die ersten k
+Komponenten zusammen erklären. Beispiel standardisiert: 28,7 % + 15,3 % = 44,0 % nach zwei
+Komponenten. Die einzelne Kurve zeigt, wie wichtig jede Komponente ist. An der kumulierten liest man
+ab, wie viele Komponenten man braucht.</p>
 </div>
 </div>
 </div>
