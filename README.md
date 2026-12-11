@@ -51,6 +51,12 @@ Foundations_of_Data_Engineering_and_Analytics/
 │   ├── sheet07.html          # Export für OLAT
 │   ├── sheet07.pdf           # Angabe
 │   └── data/                 # ccpp.csv (UCI, Datensatz 294) + robust_regression.csv (OLAT)
+├── 08/                       # Sheet 8 – Classification (LogReg, kNN, Bäume, Ensembles, Text)
+│   ├── sheet08.ipynb         # Lösung (Abgabe)
+│   ├── sheet08.html          # Export für OLAT
+│   ├── sheet08.pdf           # Angabe
+│   └── data/                 # spotify_tracks.csv (wie Sheet 6) + 20 Newsgroups (wie Sheet 5);
+│                             # heart_attack_prediction_dataset.csv liegt dabei, wird aber nicht verwendet
 ├── VO-Folien/                # Vorlesungsfolien (DEA-NN-<Thema>.pdf)
 ├── pyproject.toml            # Abhängigkeiten
 ├── uv.lock                   # exakte, gepinnte Paketversionen
@@ -103,10 +109,16 @@ uv run jupyter nbconvert --to pdf  01/sheet01.ipynb   # statische PDF-Variante
 | scikit-learn | 1.9.1 |
 | nltk       | 3.10.4  |
 | statsmodels | 0.15.0 |
+| sentence-transformers | 6.3.0 |
+| matplotlib | 3.11.2  |
 
 Für den Crawler aus Sheet 3 braucht Playwright zusätzlich einen Browser:
 `uv run playwright install chromium`. Das Notebook selbst läuft auch ohne,
 weil die gecrawlten Daten in `03/data/` liegen.
+
+Sheet 8 (Exercise 3) lädt beim ersten Lauf das Modell `all-MiniLM-L6-v2` von
+Hugging Face (rund 90 MB, Internet nötig). Danach liegt es im lokalen Cache.
+Das Berechnen der Embeddings dauert rund zwei bis drei Minuten.
 
 (Verbindlich sind die in `uv.lock` gepinnten Versionen; `pyproject.toml` listet
 die direkten Abhängigkeiten.)
